@@ -5,9 +5,9 @@ for a four-vehicle formation of unmanned ground vehicles.
 
 ## Simulation video
 
-[![Four-vehicle DTPA simulation](DTPA_simulation_preview.jpg)](DTPA_simulation.mp4)
+[![Four-vehicle DTPA simulation](DTPA_simulation_preview.jpg)](https://cdn.jsdelivr.net/gh/guoshanqi/DTPA-Disturbance-Inferred-Terrain-Perception-and-Avoidance-for-formation-of-unmanned-ground-vehicles@4210f1651084f803c1cc3904ef6b67a6d7c4b4c6/DTPA_simulation.mp4)
 
-[Watch the DTPA simulation (1 min 40 s)](DTPA_simulation.mp4)
+[Watch the DTPA simulation (1 min 40 s)](https://cdn.jsdelivr.net/gh/guoshanqi/DTPA-Disturbance-Inferred-Terrain-Perception-and-Avoidance-for-formation-of-unmanned-ground-vehicles@4210f1651084f803c1cc3904ef6b67a6d7c4b4c6/DTPA_simulation.mp4)
 
 ## Run the simulation
 
