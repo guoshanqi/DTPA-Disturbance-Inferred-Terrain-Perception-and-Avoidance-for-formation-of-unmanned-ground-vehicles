@@ -9,6 +9,12 @@ for a four-vehicle formation of unmanned ground vehicles.
 
 [Watch the DTPA simulation (1 min 40 s)](https://cdn.jsdelivr.net/gh/guoshanqi/DTPA-Disturbance-Inferred-Terrain-Perception-and-Avoidance-for-formation-of-unmanned-ground-vehicles@4210f1651084f803c1cc3904ef6b67a6d7c4b4c6/DTPA_simulation.mp4)
 
+## Experiment video
+
+[![1112 experiment recording](1112-experiment-preview.jpg)](https://cdn.jsdelivr.net/gh/guoshanqi/DTPA-Disturbance-Inferred-Terrain-Perception-and-Avoidance-for-formation-of-unmanned-ground-vehicles@954b56fb9a1c1c681af910508734ec5be759b520/1112-experiment.mp4)
+
+[Watch the 1112 experiment (3 min 47 s)](https://cdn.jsdelivr.net/gh/guoshanqi/DTPA-Disturbance-Inferred-Terrain-Perception-and-Avoidance-for-formation-of-unmanned-ground-vehicles@954b56fb9a1c1c681af910508734ec5be759b520/1112-experiment.mp4)
+
 ## Run the simulation
 
 Open MATLAB in this folder and run `main`. The virtual-leader controllers
