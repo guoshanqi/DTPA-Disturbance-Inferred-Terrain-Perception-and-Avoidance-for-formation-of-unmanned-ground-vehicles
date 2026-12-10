@@ -3,6 +3,12 @@
 MATLAB simulation of disturbance-inferred terrain perception and avoidance
 for a four-vehicle formation of unmanned ground vehicles.
 
+## Simulation video
+
+[![Four-vehicle DTPA simulation](DTPA_simulation_preview.jpg)](DTPA_simulation.mp4)
+
+[Watch the DTPA simulation (1 min 40 s)](DTPA_simulation.mp4)
+
 ## Run the simulation
 
 Open MATLAB in this folder and run `main`. The virtual-leader controllers
