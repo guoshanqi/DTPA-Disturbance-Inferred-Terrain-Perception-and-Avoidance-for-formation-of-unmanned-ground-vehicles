@@ -1,0 +1,19 @@
+# Local Python dependencies and runtime caches
+/.python_packages/
+/.matplotlib/
+__pycache__/
+*.py[cod]
+
+# Large raw experiment recordings and videos remain available locally
+/rosbag_records/
+/exp_video/
+
+# MATLAB editor autosaves
+*.asv
+
+# Generated MATLAB simulation outputs and figures
+/simulation_data_CBF_adaptive.mat
+/simulation_data_CBF_nohistory.mat
+/simulation_data_CBF_switchcontrol.mat
+/simulation_data_ROBUSTCBF.mat
+/output/
